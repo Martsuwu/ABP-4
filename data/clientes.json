@@ -1,0 +1,31 @@
+[
+    {
+        "nombre": "Alex",
+        "email": "alex@gmail.com",
+        "telefono": "12345678"
+    },
+    {
+        "nombre": "Juan",
+        "email": "juan@gmail.com",
+        "telefono": "87654321"
+    },
+    {
+        "nombre": "MARTIN",
+        "email": "Martin1@gmail.com",
+        "telefono": "988496564",
+        "direccion": "salas 930"
+    },
+    {
+        "nombre": "1",
+        "email": "mar@gmai.com",
+        "telefono": "988498838",
+        "direccion": "sjakjkj"
+    },
+    {
+        "nombre": "mari",
+        "email": "martin@gmail.com",
+        "telefono": "988496564",
+        "direccion": "salaks",
+        "tipo": "Regular"
+    }
+]
